@@ -1,0 +1,24 @@
+---
+title: "Conclusion and next steps"
+subtitle: "What the bibliometric overview establishes and what still requires study-level review"
+---
+
+## Summary
+
+The updated bibliometric corpus contains 270 records from 2016–2024. Annual publication counts increase substantially over the period and reach their highest point in 2024. The records are distributed across 177 publication sources, with articles, conference papers and proceedings papers forming the largest specified document categories, although document-type information is missing for 94 records.
+
+FHIR, machine learning, artificial intelligence, electronic health records and interoperability are the most frequent author keywords. Citation and collaboration analyses show a diverse publication landscape, but their interpretation is affected by citation-source differences, incomplete metadata, and the limits of author and affiliation disambiguation.
+
+## Implications for the review questions
+
+The bibliometric findings help describe the landscape in which AI-based clinical data-to-FHIR mapping research is situated. They identify prominent concepts and publication patterns that can guide the next stage of the review. However, they do not by themselves answer the three research questions:
+
+- **RQ1:** AI methods, mapping tasks, clinical data types and FHIR resources need to be extracted and classified at the study level.
+- **RQ2:** Evaluation measures must be examined to determine whether studies assess structural validity, mapping accuracy, clinical correctness and semantic preservation.
+- **RQ3:** Full-text analysis is needed to establish whether and how systems detect or manage incomplete, ambiguous, uncertain or unsupported information.
+
+## Limitations of the current bibliometric overview
+
+The analysis depends on the metadata available in the retrieved records. Some records lack document-type, citation, affiliation or keyword information. Citation counts are drawn from different databases and are not fully harmonized. Author and institution names may have spelling variants or unresolved identities. Network and thematic maps are exploratory representations and should be interpreted alongside the underlying records.
+
+Most importantly, the 270-record bibliometric corpus should not be equated with a final set of included full-text studies. The systematic screening and study-level synthesis are necessary before drawing conclusions about the effectiveness or reliability of particular AI mapping approaches.

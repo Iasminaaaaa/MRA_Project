@@ -1,0 +1,185 @@
+---
+title: "Bibliometric findings"
+subtitle: "An overview of the updated corpus, its publication patterns and thematic structure"
+---
+
+## At a glance
+
+The updated corpus contains **270 records** published between 2016 and 2024, drawn from **177 publication sources**. The average document age is 4.14 years, and the reported average is 30.98 citations per document. The corpus contains 1,563 author-name entries and 1,746 author appearances.
+
+<div class="metrics">
+  <div class="metric"><strong>270</strong><span>documents</span></div>
+  <div class="metric"><strong>177</strong><span>publication sources</span></div>
+  <div class="metric"><strong>48.77%</strong><span>annual growth rate</span></div>
+  <div class="metric"><strong>6.47</strong><span>co-authors per document</span></div>
+</div>
+
+The figures below summarize the dataset supplied for this updated website. Where metadata are missing or citation sources differ, the interpretation notes make those limitations explicit.
+
+## Publication activity over time
+
+![Annual scientific production from 2016 to 2024.](images/annual_scientific_production.png){fig-alt="Bar chart showing annual publication counts increasing from 3 in 2016 to 72 in 2024."}
+
+The number of records rises from 3 in 2016 to 72 in 2024. After an increase through 2019, publication activity dips in 2020, then grows each year through 2024. The overall pattern indicates a substantial expansion of research activity represented in this corpus, especially in the most recent years of the selected period.
+
+| Year | Publications | Year | Publications |
+|---:|---:|---:|---:|
+| 2016 | 3 | 2021 | 36 |
+| 2017 | 4 | 2022 | 43 |
+| 2018 | 9 | 2023 | 54 |
+| 2019 | 28 | 2024 | 72 |
+| 2020 | 21 | | |
+
+## Document types and publication sources
+
+The document-type metadata are incomplete for a substantial part of the corpus.
+
+| Document type | Records |
+|---|---:|
+| Article | 87 |
+| Conference paper | 46 |
+| Proceedings paper | 36 |
+| Book chapter | 6 |
+| Article; proceedings paper | 1 |
+| Not specified | 94 |
+| **Total** | **270** |
+
+**Interpretation.** Articles are the largest specified document category, followed by conference and proceedings papers. However, 94 records (about one-third of the corpus) have no document-type value. The distribution should therefore be interpreted with this metadata gap in mind.
+
+The most frequent publication sources are shown below.
+
+| Publication source | Records |
+|---|---:|
+| Studies in Health Technology and Informatics | 25 |
+| IEEE Access | 18 |
+| AMIA Annual Symposium Proceedings | 6 |
+| JAMIA Open | 6 |
+| Journal of Biomedical Informatics | 6 |
+| Journal of the American Medical Informatics Association | 6 |
+| CEUR Workshop Proceedings | 5 |
+| IEEE Journal of Biomedical and Health Informatics | 4 |
+| JMIR Medical Informatics | 4 |
+| Journal of Medical Internet Research | 4 |
+
+These numbers only show where the papers were published, not how good or prestigious the journals are.
+
+## Citation indicators
+
+| Indicator | Value |
+|---|---:|
+| Records in corpus | 270 |
+| Records with citation data | 253 |
+| Records without citation data | 17 |
+| Total citations | 7,837 |
+| Mean citations per record with available data | 30.98 |
+| Median citations | 7 |
+| Corpus h-index | 34 |
+| Corpus i10-index | 110 |
+
+![Mean citations per year.](images/mean_citations_by_year.png){fig-alt="Chart showing mean citations by publication year."}
+
+The mean citation count is considerably higher than the median, indicating a right-skewed distribution: a relatively small number of highly cited publications raise the average. Citation counts should be treated as descriptive indicators. The source dataset combines citation information from multiple databases, and the values are not fully harmonized.
+
+## Most cited documents
+
+The following records have the highest citation counts in the supplied dataset.
+
+| Publication | Year | Citations | Citation source |
+|---|---:|---:|---|
+| Scalable and Accurate Deep Learning with Electronic Health Records | 2018 | 2,716 | Web of Science |
+| AI in Medical Imaging Informatics: Current Challenges and Future Directions | 2020 | 706 | IEEE |
+| A Patient-Centric Health Information Exchange Framework Using Blockchain Technology | 2020 | 242 | IEEE |
+| Generative-AI-Driven Human Digital Twin in IoT Healthcare: A Comprehensive Survey | 2024 | 144 | IEEE |
+| Secondary Use of Electronic Health Record: Opportunities and Challenges | 2020 | 137 | IEEE |
+| Harnessing the Power of Smart and Connected Health to Tackle COVID-19 | 2021 | 133 | IEEE |
+| AI-Blockchain E-Healthcare Records Management Systems: A Systematic Review | 2022 | 127 | IEEE |
+| Clinical Big Data and Deep Learning: Applications, Challenges, Outlook | 2019 | 127 | Scopus |
+| Patient-Centric Healthcare Framework: Blockchain, Cloud, and IoT | 2022 | 114 | IEEE |
+| SEMEHR: Semantic Search of Clinical Notes | 2018 | 108 | Web of Science |
+
+**Interpretation.** The most cited records span broad themes such as electronic health records, medical imaging, health information exchange, blockchain, IoT and deep learning. Their prominence shows that the corpus includes a wider health-AI and interoperability context.
+
+## Authors and collaboration
+
+The most productive author-name entries are KOPANITSA G and WEN A, with six publications each, followed by JIANG G with five. Author names have not necessarily been disambiguated across databases, so these counts refer to the entries as represented in the dataset rather than verified individual researcher identities.
+
+![Author collaboration network.](images/author_collaboration_network.png){fig-alt="Network visualization of co-authorship links between author names."}
+
+The network visualizes co-authorship relationships and suggests multiple collaboration groups. It is best read as an overview of the structure of the retrieved records.
+
+## Affiliations and countries
+
+The most frequently recorded affiliations are shown below.
+
+| Affiliation | Publication occurrences |
+|---|---:|
+| Mayo Clinic | 13 |
+| Harvard Medical School | 7 |
+| Harvard University | 5 |
+| Harvard University Medical Affiliates | 5 |
+| Medical University of Vienna | 5 |
+| University of Utah | 5 |
+
+Affiliation metadata can contain variants and multiple institutions per record. These are occurrences in the available metadata, not necessarily unique papers or consolidated institutional entities.
+
+The most frequent country labels are the United States (66), Germany (30), Spain (12), the United Kingdom (11) and Austria (9).
+
+![Country collaboration network.](images/country_collaboration_network.png){fig-alt="Network visualization of collaboration between countries represented in the corpus."}
+
+The United States is the most frequent country label and is visually prominent in the collaboration network. Country counts can include multiple countries for one publication when authors are affiliated with institutions in different countries.
+
+## Author keywords
+
+The most frequent author keywords in the updated dataset are:
+
+| Keyword | Frequency |
+|---|---:|
+| FHIR | 89 |
+| Machine learning | 42 |
+| Artificial intelligence | 41 |
+| Electronic health records | 38 |
+| Interoperability | 30 |
+| Clinical decision support systems | 21 |
+
+![Most frequent author keywords.](images/top_author_keywords.png){fig-alt="Bar chart of the most frequent author keywords."}
+
+FHIR is the most frequent author keyword, followed by machine learning, artificial intelligence and electronic health records. This is consistent with the topic of the investigation: the corpus connects the FHIR standard with AI-related methods and clinical information systems. 
+
+### Keyword co-occurrence
+
+![Author keyword co-occurrence network.](images/keyword_cooccurrence_network.png){fig-alt="Network showing author keywords that occur together in publications."}
+
+The co-occurrence network shows which author keywords appear together in records. The visible prominence of FHIR, machine learning, artificial intelligence and electronic health records suggests that these concepts form an important part of the corpus vocabulary. Co-occurrence indicates shared appearance, not necessarily a direct technical relationship.
+
+## Thematic structure
+
+### Thematic map
+
+![Thematic map based on author keywords.](images/thematic_map.png){fig-alt="Thematic map positioning keyword clusters according to centrality and density."}
+
+The thematic map positions keyword clusters according to their centrality and density. In the supplied analysis, machine learning appears among basic themes, while FHIR and interoperability appear among motor themes. Digital health is positioned among niche themes, and deep learning, blockchain, Java and telemedicine appear in the emerging-or-declining quadrant.
+
+### Thematic evolution
+
+The thematic evolution output is available as an interactive analysis generated with the supplied bibliometric files. It follows themes across the periods 2016–2019, 2020–2022 and 2023–2024.
+
+[Open the thematic evolution visualization](data/thematic_evolution.html){target="_blank"}.
+
+The analysis reports continuity in themes such as machine learning, FHIR and interoperability, alongside the appearance or development of themes including blockchain, federated learning, artificial intelligence and telemedicine. Theme links represent continuity in keyword groupings across periods, not proof of direct influence between individual studies.
+
+## Conceptual structure of highly cited documents
+
+![Conceptual structure of highly cited documents.](images/conceptual_structure.png){fig-alt="Factorial map of highly cited documents, with five numbered clusters."}
+
+The conceptual structure map, generated using Multiple Correspondence Analysis (MCA), illustrates the relationships between the main terms identified in the literature. The first dimension accounts for 43.68% of the variance, while the second accounts for 17.45%, together representing 61.13% of the total variance.
+
+The map reveals several distinct thematic groups. The largest cluster, located around the origin, brings together terms such as *healthcare*, *artificial intelligence*, and *HL7*, reflecting the central focus of research connecting AI with healthcare information systems and interoperability standards. A separate cluster on the right groups terms including *wearable IoT*, *arrhythmia detection*, and *neural networks*, suggesting a research direction related to AI applications in connected health technologies and cardiovascular monitoring.
+
+Other clusters represent more specific topics. These include *cloud* and *cardiovascular disease*, as well as terms related to *evidence-based approaches*, *GDPR*, *hearing loss*, and *balance disorders*. The term *semantic interoperability* also appears as a distinct thematic element.
+
+Overall, the map suggests that the literature covers several related but differentiated research areas. While healthcare and artificial intelligence form a central thematic group, other clusters reflect applications in connected healthcare, specific clinical domains, data governance, and semantic interoperability. The spatial separation between clusters indicates differences in their thematic profiles, while the proximity of terms within clusters suggests stronger conceptual relationships.
+
+## What these findings tell us
+
+Taken together, the updated bibliometric results show a growing body of literature represented in the corpus, with FHIR, machine learning, artificial intelligence, electronic health records and interoperability among the most visible author keywords. The publications span journals and conference proceedings, and the collaboration visualizations indicate contributions across countries and research groups.
+

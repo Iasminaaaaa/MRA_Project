@@ -1,0 +1,52 @@
+---
+title: "From clinical data to interoperable healthcare"
+subtitle: "AI-based approaches to mapping clinical information into HL7 FHIR"
+page-layout: full
+---
+
+::: {.hero}
+<div class="eyebrow">SYSTEMATIC BIBLIOGRAPHIC INVESTIGATION · HEALTH INFORMATICS · ARTIFICIAL INTELLIGENCE</div>
+
+# Making clinical information understandable across systems.
+
+This research examines how artificial intelligence can support the transformation of heterogeneous clinical data into HL7 Fast Healthcare Interoperability Resources (FHIR), while preserving the meaning and context of the original information.
+
+[Explore the findings](results.qmd){.btn .btn-light}
+:::
+
+<div class="metrics">
+  <div class="metric"><strong>270</strong><span>records in the updated corpus</span></div>
+  <div class="metric"><strong>4</strong><span>bibliographic databases</span></div>
+  <div class="metric"><strong>2016–2024</strong><span>publication period</span></div>
+  <div class="metric"><strong>7,837</strong><span>available citations</span></div>
+</div>
+
+## Why this research matters
+
+Healthcare organizations use information systems that store diagnoses, medications, laboratory results, observations and medical histories in different formats and structures. Exchanging these data is not enough: their clinical meaning and context must remain understandable in the receiving system.
+
+HL7 FHIR provides a standardized way to represent and exchange healthcare information through defined resources and elements. However, existing clinical data are not necessarily organized according to FHIR. Mapping therefore involves selecting appropriate target resources, matching source elements to FHIR elements, and transforming the information without changing its clinical meaning.
+
+Artificial intelligence may help automate parts of this work, including identifying semantic relationships, interpreting clinical text and proposing mappings. Such automation also raises questions about reliability: a technically valid FHIR representation may still misrepresent the original clinical information.
+
+## What the review investigates
+
+<div class="card-grid">
+  <div class="simple-card"><h3>AI methods and mapping tasks</h3><p>Which AI techniques are used, what clinical data are mapped, and which FHIR resources or elements are addressed?</p></div>
+  <div class="simple-card"><h3>Clinical correctness</h3><p>How do studies evaluate mapping quality, correctness and preservation of clinical meaning?</p></div>
+  <div class="simple-card"><h3>Uncertainty and limitations</h3><p>How are incomplete, ambiguous, uncertain or unsupported source concepts handled?</p></div>
+</div>
+
+::: {.insight}
+**Main research question**  
+How are AI-based approaches used to map clinical data into HL7 FHIR, and how are their clinical correctness and handling of uncertain, ambiguous, or unsupported mappings evaluated?
+:::
+
+## How to read this website
+
+- **Research** introduces the problem, objectives and research questions.
+- **Methodology** describes the literature search, record preparation and bibliometric workflow.
+- **Findings** presents the updated bibliometric corpus, descriptive indicators, citation patterns, keywords and collaboration structures.
+- **Conclusion** summarizes what the bibliometric results can and cannot tell us at this stage.
+
+<p class="small-note">The figures and statistics on this website use the updated files supplied for the investigation. Bibliometric patterns describe the retrieved corpus; they do not, on their own, establish the clinical effectiveness of individual mapping systems.</p>

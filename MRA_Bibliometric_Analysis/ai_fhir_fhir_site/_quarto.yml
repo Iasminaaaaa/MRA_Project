@@ -1,0 +1,46 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "AI × FHIR"
+  description: "A systematic bibliographic investigation of AI-based approaches to clinical data-to-HL7 FHIR mapping."
+  navbar:
+    background: "#173449"
+    foreground: "#ffffff"
+    title: "AI × FHIR"
+    left:
+      - href: index.qmd
+        text: Overview
+      - href: research.qmd
+        text: Research
+      - href: methodology.qmd
+        text: Methodology
+      - href: results.qmd
+        text: Findings
+      - href: conclusion.qmd
+        text: Conclusion
+  page-footer:
+    left: "Systematic bibliographic investigation · Clinical data interoperability"
+    right: "Built with Quarto"
+  search: false
+  back-to-top-navigation: true
+
+format:
+  html:
+    theme:
+      - cosmo
+      - styles.scss
+    toc: true
+    toc-location: right
+    number-sections: false
+    code-fold: false
+    code-tools: false
+    smooth-scroll: true
+    link-external-newwindow: true
+
+execute:
+  echo: false
+  warning: false
+  message: false
+  freeze: auto

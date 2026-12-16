@@ -1,0 +1,75 @@
+---
+title: "Methodology"
+subtitle: "From database searches to a prepared bibliographic corpus"
+---
+
+## Overview
+
+The investigation follows a systematic review approach to identify and examine research on AI-based methods for mapping clinical data into HL7 FHIR. The workflow includes defining the scope, developing search terminology, selecting databases, constructing database-specific queries, retrieving records, preparing the combined dataset and conducting bibliometric analyses.
+
+```{mermaid}
+flowchart TD
+  A[Define research scope] --> B[Develop search terminology]
+  B --> C[Select bibliographic databases]
+  C --> D[Search and export records]
+  D --> E[Merge records]
+  E --> F[Deduplicate]
+  F --> G[Apply publication-year window]
+  G --> H[Check and harmonize metadata]
+  H --> I[Bibliometric analysis]
+  I --> J[Interpret and report findings]
+```
+
+## Bibliographic databases
+
+Four databases contributed records to the updated dataset.
+
+| Database | Records retrieved |
+|---|---:|
+| Scopus | 171 |
+| IEEE Xplore | 116 |
+| Web of Science (ISI) | 95 |
+| PubMed | 3 |
+
+The counts above are database-level retrieval totals before consolidation. Records can occur in more than one database, so these values should not be added to estimate the final corpus.
+
+## Search strategy
+
+The search strategy combined two principal concept groups: **FHIR** and **artificial intelligence**. Synonyms within each group were combined using `OR`, and the two groups were connected using `AND`. The search was adapted to the fields and syntax supported by each database.
+
+The terminology included expressions such as *FHIR*, *Fast Healthcare Interoperability Resources*, *HL7 FHIR*, *artificial intelligence*, *machine learning*, *deep learning*, *natural language processing*, *large language models* and *generative AI*. Additional concepts relating to clinical data, mapping, evaluation and uncertainty informed relevance assessment, without all being required terms in every database query.
+
+## Scope and eligibility considerations
+
+| Dimension | Scope |
+|---|---|
+| Publication period | 2016–2024 |
+| Language | English |
+| Domain | Healthcare, clinical information systems and health informatics |
+| AI contribution | AI contributes to the mapping process |
+| Target standard | HL7 FHIR |
+| Mapping direction | Existing clinical data to FHIR |
+
+Studies outside the intended scope include those that do not involve FHIR, apply AI only to data already represented in FHIR without a mapping component, address unrelated clinical AI applications, or describe purely rule-based mapping without an AI contribution.
+
+## Record preparation
+
+The updated dataset contains 385 records before deduplication. After duplicate removal, 271 records remained. Applying the publication-year period of 2016–2024 resulted in a final bibliometric corpus of 270 records. Of these, 269 contain abstracts, 245 contain DOI information and 239 contain author keywords.
+
+<div class="metrics">
+  <div class="metric"><strong>385</strong><span>records before deduplication</span></div>
+  <div class="metric"><strong>271</strong><span>records after deduplication</span></div>
+  <div class="metric"><strong>270</strong><span>records in final period</span></div>
+  <div class="metric"><strong>269</strong><span>records with abstracts</span></div>
+</div>
+
+Duplicates were identified using DOI values and normalized publication titles. Metadata fields were checked and harmonized for bibliometric analysis, while source-specific information was retained where needed. Missing metadata were not imputed.
+
+## Screening and bibliometric analysis
+
+Titles and abstracts were prepared for preliminary relevance assessment using ASReview. The central screening consideration was whether an AI technique contributed to mapping clinical data into FHIR. Records whose relevance could not be established from title and abstract information may require further assessment.
+
+Bibliometric analyses were performed in R using the `bibliometrix` package. The analyses cover annual scientific production, document types, publication sources, citation indicators, highly cited documents, author productivity, affiliations, countries, keyword frequencies, keyword co-occurrence, thematic mapping and evolution, collaboration networks, and a factorial map of highly cited documents.
+
+**Important distinction**  
+The 270 records represent the prepared bibliometric corpus. They are not 270 confirmed eligible full-text. The bibliometric findings therefore characterize the retrieved literature, not a completed synthesis of all included studies.
