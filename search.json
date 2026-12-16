@@ -1,0 +1,233 @@
+[
+  {
+    "objectID": "results.html",
+    "href": "results.html",
+    "title": "Bibliometric findings",
+    "section": "",
+    "text": "The updated corpus contains 270 records published between 2016 and 2024, drawn from 177 publication sources. The average document age is 4.14 years, and the reported average is 30.98 citations per document. The corpus contains 1,563 author-name entries and 1,746 author appearances.\n\n\n270documents\n\n\n177publication sources\n\n\n48.77%annual growth rate\n\n\n6.47co-authors per document\n\n\nThe figures below summarize the dataset supplied for this updated website. Where metadata are missing or citation sources differ, the interpretation notes make those limitations explicit."
+  },
+  {
+    "objectID": "results.html#at-a-glance",
+    "href": "results.html#at-a-glance",
+    "title": "Bibliometric findings",
+    "section": "",
+    "text": "The updated corpus contains 270 records published between 2016 and 2024, drawn from 177 publication sources. The average document age is 4.14 years, and the reported average is 30.98 citations per document. The corpus contains 1,563 author-name entries and 1,746 author appearances.\n\n\n270documents\n\n\n177publication sources\n\n\n48.77%annual growth rate\n\n\n6.47co-authors per document\n\n\nThe figures below summarize the dataset supplied for this updated website. Where metadata are missing or citation sources differ, the interpretation notes make those limitations explicit."
+  },
+  {
+    "objectID": "results.html#publication-activity-over-time",
+    "href": "results.html#publication-activity-over-time",
+    "title": "Bibliometric findings",
+    "section": "Publication activity over time",
+    "text": "Publication activity over time\n\n\n\nAnnual scientific production from 2016 to 2024.\n\n\nThe number of records rises from 3 in 2016 to 72 in 2024. After an increase through 2019, publication activity dips in 2020, then grows each year through 2024. The overall pattern indicates a substantial expansion of research activity represented in this corpus, especially in the most recent years of the selected period.\n\n\n\nYear\nPublications\nYear\nPublications\n\n\n\n\n2016\n3\n2021\n36\n\n\n2017\n4\n2022\n43\n\n\n2018\n9\n2023\n54\n\n\n2019\n28\n2024\n72\n\n\n2020\n21"
+  },
+  {
+    "objectID": "results.html#document-types-and-publication-sources",
+    "href": "results.html#document-types-and-publication-sources",
+    "title": "Bibliometric findings",
+    "section": "Document types and publication sources",
+    "text": "Document types and publication sources\nThe document-type metadata are incomplete for a substantial part of the corpus.\n\n\n\nDocument type\nRecords\n\n\n\n\nArticle\n87\n\n\nConference paper\n46\n\n\nProceedings paper\n36\n\n\nBook chapter\n6\n\n\nArticle; proceedings paper\n1\n\n\nNot specified\n94\n\n\nTotal\n270\n\n\n\nInterpretation. Articles are the largest specified document category, followed by conference and proceedings papers. However, 94 records (about one-third of the corpus) have no document-type value. The distribution should therefore be interpreted with this metadata gap in mind.\nThe most frequent publication sources are shown below.\n\n\n\nPublication source\nRecords\n\n\n\n\nStudies in Health Technology and Informatics\n25\n\n\nIEEE Access\n18\n\n\nAMIA Annual Symposium Proceedings\n6\n\n\nJAMIA Open\n6\n\n\nJournal of Biomedical Informatics\n6\n\n\nJournal of the American Medical Informatics Association\n6\n\n\nCEUR Workshop Proceedings\n5\n\n\nIEEE Journal of Biomedical and Health Informatics\n4\n\n\nJMIR Medical Informatics\n4\n\n\nJournal of Medical Internet Research\n4\n\n\n\nThese numbers only show where the papers were published, not how good or prestigious the journals are."
+  },
+  {
+    "objectID": "results.html#citation-indicators",
+    "href": "results.html#citation-indicators",
+    "title": "Bibliometric findings",
+    "section": "Citation indicators",
+    "text": "Citation indicators\n\n\n\nIndicator\nValue\n\n\n\n\nRecords in corpus\n270\n\n\nRecords with citation data\n253\n\n\nRecords without citation data\n17\n\n\nTotal citations\n7,837\n\n\nMean citations per record with available data\n30.98\n\n\nMedian citations\n7\n\n\nCorpus h-index\n34\n\n\nCorpus i10-index\n110\n\n\n\n\n\n\nMean citations per year.\n\n\nThe mean citation count is considerably higher than the median, indicating a right-skewed distribution: a relatively small number of highly cited publications raise the average. Citation counts should be treated as descriptive indicators. The source dataset combines citation information from multiple databases, and the values are not fully harmonized."
+  },
+  {
+    "objectID": "results.html#most-cited-documents",
+    "href": "results.html#most-cited-documents",
+    "title": "Bibliometric findings",
+    "section": "Most cited documents",
+    "text": "Most cited documents\nThe following records have the highest citation counts in the supplied dataset.\n\n\n\n\n\n\n\n\n\nPublication\nYear\nCitations\nCitation source\n\n\n\n\nScalable and Accurate Deep Learning with Electronic Health Records\n2018\n2,716\nWeb of Science\n\n\nAI in Medical Imaging Informatics: Current Challenges and Future Directions\n2020\n706\nIEEE\n\n\nA Patient-Centric Health Information Exchange Framework Using Blockchain Technology\n2020\n242\nIEEE\n\n\nGenerative-AI-Driven Human Digital Twin in IoT Healthcare: A Comprehensive Survey\n2024\n144\nIEEE\n\n\nSecondary Use of Electronic Health Record: Opportunities and Challenges\n2020\n137\nIEEE\n\n\nHarnessing the Power of Smart and Connected Health to Tackle COVID-19\n2021\n133\nIEEE\n\n\nAI-Blockchain E-Healthcare Records Management Systems: A Systematic Review\n2022\n127\nIEEE\n\n\nClinical Big Data and Deep Learning: Applications, Challenges, Outlook\n2019\n127\nScopus\n\n\nPatient-Centric Healthcare Framework: Blockchain, Cloud, and IoT\n2022\n114\nIEEE\n\n\nSEMEHR: Semantic Search of Clinical Notes\n2018\n108\nWeb of Science\n\n\n\nInterpretation. The most cited records span broad themes such as electronic health records, medical imaging, health information exchange, blockchain, IoT and deep learning. Their prominence shows that the corpus includes a wider health-AI and interoperability context."
+  },
+  {
+    "objectID": "results.html#authors-and-collaboration",
+    "href": "results.html#authors-and-collaboration",
+    "title": "Bibliometric findings",
+    "section": "Authors and collaboration",
+    "text": "Authors and collaboration\nThe most productive author-name entries are KOPANITSA G and WEN A, with six publications each, followed by JIANG G with five. Author names have not necessarily been disambiguated across databases, so these counts refer to the entries as represented in the dataset rather than verified individual researcher identities.\n\n\n\nAuthor collaboration network.\n\n\nThe network visualizes co-authorship relationships and suggests multiple collaboration groups. It is best read as an overview of the structure of the retrieved records."
+  },
+  {
+    "objectID": "results.html#affiliations-and-countries",
+    "href": "results.html#affiliations-and-countries",
+    "title": "Bibliometric findings",
+    "section": "Affiliations and countries",
+    "text": "Affiliations and countries\nThe most frequently recorded affiliations are shown below.\n\n\n\nAffiliation\nPublication occurrences\n\n\n\n\nMayo Clinic\n13\n\n\nHarvard Medical School\n7\n\n\nHarvard University\n5\n\n\nHarvard University Medical Affiliates\n5\n\n\nMedical University of Vienna\n5\n\n\nUniversity of Utah\n5\n\n\n\nAffiliation metadata can contain variants and multiple institutions per record. These are occurrences in the available metadata, not necessarily unique papers or consolidated institutional entities.\nThe most frequent country labels are the United States (66), Germany (30), Spain (12), the United Kingdom (11) and Austria (9).\n\n\n\nCountry collaboration network.\n\n\nThe United States is the most frequent country label and is visually prominent in the collaboration network. Country counts can include multiple countries for one publication when authors are affiliated with institutions in different countries."
+  },
+  {
+    "objectID": "results.html#author-keywords",
+    "href": "results.html#author-keywords",
+    "title": "Bibliometric findings",
+    "section": "Author keywords",
+    "text": "Author keywords\nThe most frequent author keywords in the updated dataset are:\n\n\n\nKeyword\nFrequency\n\n\n\n\nFHIR\n89\n\n\nMachine learning\n42\n\n\nArtificial intelligence\n41\n\n\nElectronic health records\n38\n\n\nInteroperability\n30\n\n\nClinical decision support systems\n21\n\n\n\n\n\n\nMost frequent author keywords.\n\n\nFHIR is the most frequent author keyword, followed by machine learning, artificial intelligence and electronic health records. This is consistent with the topic of the investigation: the corpus connects the FHIR standard with AI-related methods and clinical information systems.\n\nKeyword co-occurrence\n\n\n\nAuthor keyword co-occurrence network.\n\n\nThe co-occurrence network shows which author keywords appear together in records. The visible prominence of FHIR, machine learning, artificial intelligence and electronic health records suggests that these concepts form an important part of the corpus vocabulary. Co-occurrence indicates shared appearance, not necessarily a direct technical relationship."
+  },
+  {
+    "objectID": "results.html#thematic-structure",
+    "href": "results.html#thematic-structure",
+    "title": "Bibliometric findings",
+    "section": "Thematic structure",
+    "text": "Thematic structure\n\nThematic map\n\n\n\nThematic map based on author keywords.\n\n\nThe thematic map positions keyword clusters according to their centrality and density. In the supplied analysis, machine learning appears among basic themes, while FHIR and interoperability appear among motor themes. Digital health is positioned among niche themes, and deep learning, blockchain, Java and telemedicine appear in the emerging-or-declining quadrant.\n\n\nThematic evolution\nThe thematic evolution output is available as an interactive analysis generated with the supplied bibliometric files. It follows themes across the periods 2016–2019, 2020–2022 and 2023–2024.\nOpen the thematic evolution visualization.\nThe analysis reports continuity in themes such as machine learning, FHIR and interoperability, alongside the appearance or development of themes including blockchain, federated learning, artificial intelligence and telemedicine. Theme links represent continuity in keyword groupings across periods, not proof of direct influence between individual studies."
+  },
+  {
+    "objectID": "results.html#conceptual-structure-of-highly-cited-documents",
+    "href": "results.html#conceptual-structure-of-highly-cited-documents",
+    "title": "Bibliometric findings",
+    "section": "Conceptual structure of highly cited documents",
+    "text": "Conceptual structure of highly cited documents\n\n\n\nConceptual structure of highly cited documents.\n\n\nThe conceptual structure map, generated using Multiple Correspondence Analysis (MCA), illustrates the relationships between the main terms identified in the literature. The first dimension accounts for 43.68% of the variance, while the second accounts for 17.45%, together representing 61.13% of the total variance.\nThe map reveals several distinct thematic groups. The largest cluster, located around the origin, brings together terms such as healthcare, artificial intelligence, and HL7, reflecting the central focus of research connecting AI with healthcare information systems and interoperability standards. A separate cluster on the right groups terms including wearable IoT, arrhythmia detection, and neural networks, suggesting a research direction related to AI applications in connected health technologies and cardiovascular monitoring.\nOther clusters represent more specific topics. These include cloud and cardiovascular disease, as well as terms related to evidence-based approaches, GDPR, hearing loss, and balance disorders. The term semantic interoperability also appears as a distinct thematic element.\nOverall, the map suggests that the literature covers several related but differentiated research areas. While healthcare and artificial intelligence form a central thematic group, other clusters reflect applications in connected healthcare, specific clinical domains, data governance, and semantic interoperability. The spatial separation between clusters indicates differences in their thematic profiles, while the proximity of terms within clusters suggests stronger conceptual relationships."
+  },
+  {
+    "objectID": "results.html#what-these-findings-tell-us",
+    "href": "results.html#what-these-findings-tell-us",
+    "title": "Bibliometric findings",
+    "section": "What these findings tell us",
+    "text": "What these findings tell us\nTaken together, the updated bibliometric results show a growing body of literature represented in the corpus, with FHIR, machine learning, artificial intelligence, electronic health records and interoperability among the most visible author keywords. The publications span journals and conference proceedings, and the collaboration visualizations indicate contributions across countries and research groups."
+  },
+  {
+    "objectID": "methodology.html",
+    "href": "methodology.html",
+    "title": "Methodology",
+    "section": "",
+    "text": "The investigation follows a systematic review approach to identify and examine research on AI-based methods for mapping clinical data into HL7 FHIR. The workflow includes defining the scope, developing search terminology, selecting databases, constructing database-specific queries, retrieving records, preparing the combined dataset and conducting bibliometric analyses.\n\n\n\n\n\nflowchart TD\n  A[Define research scope] --&gt; B[Develop search terminology]\n  B --&gt; C[Select bibliographic databases]\n  C --&gt; D[Search and export records]\n  D --&gt; E[Merge records]\n  E --&gt; F[Deduplicate]\n  F --&gt; G[Apply publication-year window]\n  G --&gt; H[Check and harmonize metadata]\n  H --&gt; I[Bibliometric analysis]\n  I --&gt; J[Interpret and report findings]"
+  },
+  {
+    "objectID": "methodology.html#overview",
+    "href": "methodology.html#overview",
+    "title": "Methodology",
+    "section": "",
+    "text": "The investigation follows a systematic review approach to identify and examine research on AI-based methods for mapping clinical data into HL7 FHIR. The workflow includes defining the scope, developing search terminology, selecting databases, constructing database-specific queries, retrieving records, preparing the combined dataset and conducting bibliometric analyses.\n\n\n\n\n\nflowchart TD\n  A[Define research scope] --&gt; B[Develop search terminology]\n  B --&gt; C[Select bibliographic databases]\n  C --&gt; D[Search and export records]\n  D --&gt; E[Merge records]\n  E --&gt; F[Deduplicate]\n  F --&gt; G[Apply publication-year window]\n  G --&gt; H[Check and harmonize metadata]\n  H --&gt; I[Bibliometric analysis]\n  I --&gt; J[Interpret and report findings]"
+  },
+  {
+    "objectID": "methodology.html#bibliographic-databases",
+    "href": "methodology.html#bibliographic-databases",
+    "title": "Methodology",
+    "section": "Bibliographic databases",
+    "text": "Bibliographic databases\nFour databases contributed records to the updated dataset.\n\n\n\nDatabase\nRecords retrieved\n\n\n\n\nScopus\n171\n\n\nIEEE Xplore\n116\n\n\nWeb of Science (ISI)\n95\n\n\nPubMed\n3\n\n\n\nThe counts above are database-level retrieval totals before consolidation. Records can occur in more than one database, so these values should not be added to estimate the final corpus."
+  },
+  {
+    "objectID": "methodology.html#search-strategy",
+    "href": "methodology.html#search-strategy",
+    "title": "Methodology",
+    "section": "Search strategy",
+    "text": "Search strategy\nThe search strategy combined two principal concept groups: FHIR and artificial intelligence. Synonyms within each group were combined using OR, and the two groups were connected using AND. The search was adapted to the fields and syntax supported by each database.\nThe terminology included expressions such as FHIR, Fast Healthcare Interoperability Resources, HL7 FHIR, artificial intelligence, machine learning, deep learning, natural language processing, large language models and generative AI. Additional concepts relating to clinical data, mapping, evaluation and uncertainty informed relevance assessment, without all being required terms in every database query."
+  },
+  {
+    "objectID": "methodology.html#scope-and-eligibility-considerations",
+    "href": "methodology.html#scope-and-eligibility-considerations",
+    "title": "Methodology",
+    "section": "Scope and eligibility considerations",
+    "text": "Scope and eligibility considerations\n\n\n\n\n\n\n\nDimension\nScope\n\n\n\n\nPublication period\n2016–2024\n\n\nLanguage\nEnglish\n\n\nDomain\nHealthcare, clinical information systems and health informatics\n\n\nAI contribution\nAI contributes to the mapping process\n\n\nTarget standard\nHL7 FHIR\n\n\nMapping direction\nExisting clinical data to FHIR\n\n\n\nStudies outside the intended scope include those that do not involve FHIR, apply AI only to data already represented in FHIR without a mapping component, address unrelated clinical AI applications, or describe purely rule-based mapping without an AI contribution."
+  },
+  {
+    "objectID": "methodology.html#record-preparation",
+    "href": "methodology.html#record-preparation",
+    "title": "Methodology",
+    "section": "Record preparation",
+    "text": "Record preparation\nThe updated dataset contains 385 records before deduplication. After duplicate removal, 271 records remained. Applying the publication-year period of 2016–2024 resulted in a final bibliometric corpus of 270 records. Of these, 269 contain abstracts, 245 contain DOI information and 239 contain author keywords.\n\n\n385records before deduplication\n\n\n271records after deduplication\n\n\n270records in final period\n\n\n269records with abstracts\n\n\nDuplicates were identified using DOI values and normalized publication titles. Metadata fields were checked and harmonized for bibliometric analysis, while source-specific information was retained where needed. Missing metadata were not imputed."
+  },
+  {
+    "objectID": "methodology.html#screening-and-bibliometric-analysis",
+    "href": "methodology.html#screening-and-bibliometric-analysis",
+    "title": "Methodology",
+    "section": "Screening and bibliometric analysis",
+    "text": "Screening and bibliometric analysis\nTitles and abstracts were prepared for preliminary relevance assessment using ASReview. The central screening consideration was whether an AI technique contributed to mapping clinical data into FHIR. Records whose relevance could not be established from title and abstract information may require further assessment.\nBibliometric analyses were performed in R using the bibliometrix package. The analyses cover annual scientific production, document types, publication sources, citation indicators, highly cited documents, author productivity, affiliations, countries, keyword frequencies, keyword co-occurrence, thematic mapping and evolution, collaboration networks, and a factorial map of highly cited documents.\nImportant distinction\nThe 270 records represent the prepared bibliometric corpus. They are not 270 confirmed eligible full-text. The bibliometric findings therefore characterize the retrieved literature, not a completed synthesis of all included studies."
+  },
+  {
+    "objectID": "conclusion.html",
+    "href": "conclusion.html",
+    "title": "Conclusion and next steps",
+    "section": "",
+    "text": "The updated bibliometric corpus contains 270 records from 2016–2024. Annual publication counts increase substantially over the period and reach their highest point in 2024. The records are distributed across 177 publication sources, with articles, conference papers and proceedings papers forming the largest specified document categories, although document-type information is missing for 94 records.\nFHIR, machine learning, artificial intelligence, electronic health records and interoperability are the most frequent author keywords. Citation and collaboration analyses show a diverse publication landscape, but their interpretation is affected by citation-source differences, incomplete metadata, and the limits of author and affiliation disambiguation."
+  },
+  {
+    "objectID": "conclusion.html#summary",
+    "href": "conclusion.html#summary",
+    "title": "Conclusion and next steps",
+    "section": "",
+    "text": "The updated bibliometric corpus contains 270 records from 2016–2024. Annual publication counts increase substantially over the period and reach their highest point in 2024. The records are distributed across 177 publication sources, with articles, conference papers and proceedings papers forming the largest specified document categories, although document-type information is missing for 94 records.\nFHIR, machine learning, artificial intelligence, electronic health records and interoperability are the most frequent author keywords. Citation and collaboration analyses show a diverse publication landscape, but their interpretation is affected by citation-source differences, incomplete metadata, and the limits of author and affiliation disambiguation."
+  },
+  {
+    "objectID": "conclusion.html#implications-for-the-review-questions",
+    "href": "conclusion.html#implications-for-the-review-questions",
+    "title": "Conclusion and next steps",
+    "section": "Implications for the review questions",
+    "text": "Implications for the review questions\nThe bibliometric findings help describe the landscape in which AI-based clinical data-to-FHIR mapping research is situated. They identify prominent concepts and publication patterns that can guide the next stage of the review. However, they do not by themselves answer the three research questions:\n\nRQ1: AI methods, mapping tasks, clinical data types and FHIR resources need to be extracted and classified at the study level.\nRQ2: Evaluation measures must be examined to determine whether studies assess structural validity, mapping accuracy, clinical correctness and semantic preservation.\nRQ3: Full-text analysis is needed to establish whether and how systems detect or manage incomplete, ambiguous, uncertain or unsupported information."
+  },
+  {
+    "objectID": "conclusion.html#limitations-of-the-current-bibliometric-overview",
+    "href": "conclusion.html#limitations-of-the-current-bibliometric-overview",
+    "title": "Conclusion and next steps",
+    "section": "Limitations of the current bibliometric overview",
+    "text": "Limitations of the current bibliometric overview\nThe analysis depends on the metadata available in the retrieved records. Some records lack document-type, citation, affiliation or keyword information. Citation counts are drawn from different databases and are not fully harmonized. Author and institution names may have spelling variants or unresolved identities. Network and thematic maps are exploratory representations and should be interpreted alongside the underlying records.\nMost importantly, the 270-record bibliometric corpus should not be equated with a final set of included full-text studies. The systematic screening and study-level synthesis are necessary before drawing conclusions about the effectiveness or reliability of particular AI mapping approaches."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "From clinical data to interoperable healthcare",
+    "section": "",
+    "text": "SYSTEMATIC BIBLIOGRAPHIC INVESTIGATION · HEALTH INFORMATICS · ARTIFICIAL INTELLIGENCE\n\n\n\nThis research examines how artificial intelligence can support the transformation of heterogeneous clinical data into HL7 Fast Healthcare Interoperability Resources (FHIR), while preserving the meaning and context of the original information.\nExplore the findings"
+  },
+  {
+    "objectID": "index.html#why-this-research-matters",
+    "href": "index.html#why-this-research-matters",
+    "title": "From clinical data to interoperable healthcare",
+    "section": "Why this research matters",
+    "text": "Why this research matters\nHealthcare organizations use information systems that store diagnoses, medications, laboratory results, observations and medical histories in different formats and structures. Exchanging these data is not enough: their clinical meaning and context must remain understandable in the receiving system.\nHL7 FHIR provides a standardized way to represent and exchange healthcare information through defined resources and elements. However, existing clinical data are not necessarily organized according to FHIR. Mapping therefore involves selecting appropriate target resources, matching source elements to FHIR elements, and transforming the information without changing its clinical meaning.\nArtificial intelligence may help automate parts of this work, including identifying semantic relationships, interpreting clinical text and proposing mappings. Such automation also raises questions about reliability: a technically valid FHIR representation may still misrepresent the original clinical information."
+  },
+  {
+    "objectID": "index.html#what-the-review-investigates",
+    "href": "index.html#what-the-review-investigates",
+    "title": "From clinical data to interoperable healthcare",
+    "section": "What the review investigates",
+    "text": "What the review investigates\n\n\n\nAI methods and mapping tasks\n\n\nWhich AI techniques are used, what clinical data are mapped, and which FHIR resources or elements are addressed?\n\n\n\n\nClinical correctness\n\n\nHow do studies evaluate mapping quality, correctness and preservation of clinical meaning?\n\n\n\n\nUncertainty and limitations\n\n\nHow are incomplete, ambiguous, uncertain or unsupported source concepts handled?\n\n\n\n\nMain research question\nHow are AI-based approaches used to map clinical data into HL7 FHIR, and how are their clinical correctness and handling of uncertain, ambiguous, or unsupported mappings evaluated?"
+  },
+  {
+    "objectID": "index.html#how-to-read-this-website",
+    "href": "index.html#how-to-read-this-website",
+    "title": "From clinical data to interoperable healthcare",
+    "section": "How to read this website",
+    "text": "How to read this website\n\nResearch introduces the problem, objectives and research questions.\nMethodology describes the literature search, record preparation and bibliometric workflow.\nFindings presents the updated bibliometric corpus, descriptive indicators, citation patterns, keywords and collaboration structures.\nConclusion summarizes what the bibliometric results can and cannot tell us at this stage.\n\n\nThe figures and statistics on this website use the updated files supplied for the investigation. Bibliometric patterns describe the retrieved corpus; they do not, on their own, establish the clinical effectiveness of individual mapping systems."
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research focus",
+    "section": "",
+    "text": "Healthcare information systems store increasingly large amounts of clinical data, including diagnoses, medications, laboratory results, clinical observations and medical histories. These data are generated by different organizations and systems, which may use different structures, formats and terminologies. As a result, exchanging clinical information is not simply a matter of transferring data: the information must retain its original meaning when represented elsewhere.\nHealthcare interoperability aims to enable information systems to exchange and interpret clinical information consistently. Health Level Seven (HL7) Fast Healthcare Interoperability Resources (FHIR) supports this goal by defining standardized resources and elements for representing healthcare information.\nExisting clinical data, however, are not necessarily organized according to the FHIR specification. A mapping process must identify the appropriate target resource, match source data elements to corresponding FHIR elements, and transform the information while preserving its clinical meaning."
+  },
+  {
+    "objectID": "research.html#the-mapping-challenge",
+    "href": "research.html#the-mapping-challenge",
+    "title": "Research focus",
+    "section": "",
+    "text": "Healthcare information systems store increasingly large amounts of clinical data, including diagnoses, medications, laboratory results, clinical observations and medical histories. These data are generated by different organizations and systems, which may use different structures, formats and terminologies. As a result, exchanging clinical information is not simply a matter of transferring data: the information must retain its original meaning when represented elsewhere.\nHealthcare interoperability aims to enable information systems to exchange and interpret clinical information consistently. Health Level Seven (HL7) Fast Healthcare Interoperability Resources (FHIR) supports this goal by defining standardized resources and elements for representing healthcare information.\nExisting clinical data, however, are not necessarily organized according to the FHIR specification. A mapping process must identify the appropriate target resource, match source data elements to corresponding FHIR elements, and transform the information while preserving its clinical meaning."
+  },
+  {
+    "objectID": "research.html#a-simple-example",
+    "href": "research.html#a-simple-example",
+    "title": "Research focus",
+    "section": "A simple example",
+    "text": "A simple example\nA hospital database may store a laboratory result with a patient identifier, test name, result, unit and date. In FHIR, this information may be represented using an Observation resource. The test name, result, unit, patient and date must each be assigned to appropriate FHIR elements. The task is therefore semantic as well as structural: the target representation must preserve what the original clinical record says."
+  },
+  {
+    "objectID": "research.html#why-consider-artificial-intelligence",
+    "href": "research.html#why-consider-artificial-intelligence",
+    "title": "Research focus",
+    "section": "Why consider artificial intelligence?",
+    "text": "Why consider artificial intelligence?\nTraditionally, mapping has relied substantially on manually defined mappings, transformation rules and terminology services. These approaches can be predictable, but developing and maintaining mappings across heterogeneous data sources may require considerable effort.\nMachine learning, natural language processing, deep learning and large language models offer alternative ways to automate parts of mapping. They may help identify semantic relationships between clinical concepts, interpret unstructured text and propose mappings between source data and FHIR representations.\nAutomation introduces reliability concerns. A model may select an inappropriate resource, assign a source element to the wrong target element, lose clinical context or propose a mapping when the available information is insufficient. A syntactically valid FHIR output is not necessarily a clinically correct one."
+  },
+  {
+    "objectID": "research.html#objectives",
+    "href": "research.html#objectives",
+    "title": "Research focus",
+    "section": "Objectives",
+    "text": "Objectives\nThis systematic review aims to:\n\nIdentify and classify the AI methods employed for clinical data-to-FHIR mapping.\nCharacterize the mapping tasks, types of clinical data, and FHIR resources or elements involved.\nExamine evaluation strategies used to assess mapping quality, clinical correctness and semantic preservation.\nInvestigate how existing approaches handle incomplete, ambiguous, uncertain or unsupported information."
+  },
+  {
+    "objectID": "research.html#research-questions",
+    "href": "research.html#research-questions",
+    "title": "Research focus",
+    "section": "Research questions",
+    "text": "Research questions\nRQ1. Which AI methods are used for clinical data-to-FHIR mapping, and what mapping tasks, clinical data types, and FHIR resources or elements are addressed?\nRQ2. How are the quality, clinical correctness, and semantic preservation of AI-based mappings evaluated?\nRQ3. How do existing approaches handle incomplete, ambiguous, uncertain, or unsupported clinical information during the mapping process?\n\nScope of the current findings\nThe bibliometric analysis describes the publication landscape and themes in the retrieved records. Answering the research questions in full requires study-level screening and examination of the included papers; bibliometric indicators alone cannot establish which mapping methods are clinically reliable."
+  }
+]
